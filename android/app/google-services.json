@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "263027733231",
+    "project_id": "tuto-d2d74",
+    "storage_bucket": "tuto-d2d74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:263027733231:android:e98776e8922689ddf8211a",
+        "android_client_info": {
+          "package_name": "com.example.tuto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmayhNnMozsABSt54n55O935URnu-FHUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
